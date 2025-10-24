@@ -35,7 +35,7 @@ export default function ISMTWebsite() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
-              <Image src="/images/ismt-logo.png" alt="ISMT Logo" width={48} height={48} className="rounded-lg" />
+              <Image src="/images/logo-ismt.png" alt="ISMT Logo" width={48} height={48} className="rounded-lg" />
               <div>
                 <h1 className="text-2xl font-bold text-gray-900">ISMT</h1>
                 <p className="text-sm text-gray-600">College</p>
@@ -535,7 +535,7 @@ export default function ISMTWebsite() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
             <div className="">
               <div className="flex items-center space-x-3 mb-6">
-                <Image src="/images/ismt-logo.png" alt="ISMT Logo" width={40} height={40} className="rounded-lg" />
+                <Image src="/images/logo.png" alt="ISMT Logo" width={40} height={40} className="rounded-lg" />
                 <div>
                   <h3 className="text-xl font-bold">ISMT</h3>
                   <p className="text-gray-400 text-sm">College</p>
